@@ -1,0 +1,9 @@
+# Packages used across the days (install in Colab with !pip install -q -U ...)
+openai
+langchain
+langchain-core
+langchain-groq
+langgraph
+gspread
+chromadb
+pydantic
